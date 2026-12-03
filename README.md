@@ -1,7 +1,7 @@
 # Three.js from a single photo
 
-For every prompt photo this miner requests drafts from the competition witness, checks the renders against it,
-improves the leading drafts over several rounds and returns exactly one module within the per-prompt limits.
+For every prompt photo this miner requests opening drafts with distinct focuses from the competition witness,
+checks the renders against the photo and refines the best with a photo-matching checklist within the limits.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
